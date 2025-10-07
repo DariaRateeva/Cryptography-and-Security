@@ -4,14 +4,14 @@ public class CaesarCipher {
     private static final String ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
     private static final int ALPHABET_SIZE = 26;
 
-     //character to num converter
+    //character to num converter
     private static int charToNum(char c) {
-        return c - 'A';
+        return ALPHABET.indexOf(c);
     }
 
     //num to char converter
     private static char numToChar(int num) {
-        return (char) ('A' + num);
+        return ALPHABET.charAt(num);
     }
 
     //char validator
